@@ -1,92 +1,66 @@
-<!-- ========================= PROFILE HEADER ========================= -->
-
-<h1 align="center">Hi 👋, I'm Omnia Abdelnasser</h1>
-
-<h3 align="center">
-Full Stack Developer (React.js & Node.js) | Software Tester
-</h3>
+<h1 align="center">Omnia Abdelnasser</h1>
 
 <p align="center">
-Building scalable web applications and ensuring software quality through modern development and testing practices.
+  <b>Full Stack Developer</b> · React.js & Node.js<br/>
+  <b>Software Tester</b> · Manual & Automation
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/omniya-abdelnasser-214484355">LinkedIn</a> ·
+  <a href="https://github.com/Omnia-Abdelnasser">GitHub</a> ·
+  <a href="mailto:omniaabdelnasser067@gmail.com">Email</a>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## About
 
-- 💻 Full Stack Developer specializing in **React.js** and **Node.js**.
-- 🚀 Passionate about building responsive web applications and secure REST APIs.
-- 🧪 Software Tester with experience in **Manual** and **Automation Testing**.
-- 🌱 Continuously learning new technologies and best practices.
+Final-year Computer Science student at South Valley University. I build full stack web applications with React.js and Node.js, and I test them, manually and automatically.
 
----
-
-# 💻 Tech Stack
-
-### 🎨 Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,tailwind,vite" />
-</p>
-
-**HTML • CSS • JavaScript • TypeScript • React.js • Next.js • Tailwind CSS • Zustand • TanStack Query**
+- **Development:** responsive interfaces in React and Next.js, secure REST APIs in Node.js
+- **Testing:** test case design, manual testing, and automation with Selenium, TestNG and Postman
+- **Currently learning:** Docker fundamentals and system design
 
 ---
 
-### ⚙️ Backend
+## Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mysql" />
-</p>
+**Frontend**
+HTML · CSS · JavaScript · TypeScript · React.js · Next.js · Tailwind CSS · Zustand · TanStack Query · Vite
 
-**Node.js • Express.js • Prisma ORM • MySQL • REST APIs • JWT Authentication**
+**Backend**
+Node.js · Express.js · Prisma ORM · MySQL · MongoDB · REST APIs · JWT Authentication
 
----
+**Testing**
+Manual Testing · Test Case Design · Automation Testing · Java · Selenium WebDriver · TestNG · Maven · Postman
 
-### 🧪 Software Testing
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,maven,postman" />
-</p>
-
-**Manual Testing • Automation Testing • Java • Selenium WebDriver • TestNG • Maven • Postman**
+**Tools**
+Git · GitHub · VS Code · Figma · npm · Docker (basics)
 
 ---
 
-### 🛠️ Tools
+## Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
-</p>
+**Handmade** — E-commerce storefront, built solo and deployed live.
+Next.js 15 · TypeScript · Tailwind CSS · Shadcn/UI
+[Live](https://handmade-one.vercel.app) · [Code](https://github.com/Omnia-Abdelnasser/Handmade)
 
-**Git • GitHub • VS Code • Figma • npm**
+**Cash for Trash** — Backend for a recycling rewards platform: REST APIs and data modelling, built with a team.
+Node.js · Prisma · REST APIs
+[Code](https://github.com/Cash-For-Trash/cash-for-trash-backend)
 
----
+**Web Portfolio** — Personal portfolio front end.
+React
 
-## 📬 Connect with Me
+**Qadiyati** — Graduation project: a legal platform connecting clients and lawyers, documented with an SRS and a verified-lawyer onboarding flow.
+Team project
 
-<p align="left">
-
-<a href="https://www.linkedin.com/in/omniya-abdelnasser-214484355" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://wa.me/201552769471" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Omnia-Abdelnasser" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
+More on my [GitHub repositories](https://github.com/Omnia-Abdelnasser?tab=repositories).
 
 ---
 
-<div align="center">
+## Contact
 
-### ⭐ Thanks for visiting my profile!
-
-**Full Stack Developer • React.js • Node.js • Software Tester**
-
-</div>
+- LinkedIn: [omniya-abdelnasser](https://www.linkedin.com/in/omniya-abdelnasser-214484355)
+- Email: omniaabdelnasser067@gmail.com
+- GitHub: [Omnia-Abdelnasser](https://github.com/Omnia-Abdelnasser)
