@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/omniya-abdelnasser-214484355">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/omnia-abdelnasser">LinkedIn</a> ·
   <a href="https://github.com/Omnia-Abdelnasser">GitHub</a> ·
   <a href="mailto:omniaabdelnasser067@gmail.com">Email</a>
 </p>
